@@ -1,19 +1,16 @@
-# Курсовая работа по профессии "DevOps-инженер с нуля" - `Фомичев Анатолий`
+# Домашнее задание к занятию 1. «Введение в виртуализацию» - `Фомичев Анатолий`
 
-## Ссылка на задачу курсовой работы - https://github.com/netology-code/fops-sysadm-diplom/blob/diplom-zabbix/README.md
+## Ссылка на задачу курсовой работы - https://github.com/netology-code/virtd-homeworks/tree/shvirtd-1/05-virt-01-basics
 
 
 ### Задача 1
-
+  
 
  
 
 
-![alt text](https://github.com/SLzDevOps/netology_devopswork/blob/main/Screenshots/Screenshot_592.png).
-![alt text](https://github.com/SLzDevOps/netology_devopswork/blob/main/Screenshots/Screenshot_593.png).
-![alt text](https://github.com/SLzDevOps/netology_devopswork/blob/main/Screenshots/Screenshot_594.png).
-![alt text](https://github.com/SLzDevOps/netology_devopswork/blob/main/Screenshots/Screenshot_603.png).
-![alt text](https://github.com/SLzDevOps/netology_devopswork/blob/main/Screenshots/Screenshot_601.png).
+![alt text](https://github.com/SLzDevOps/netology-virt-1/blob/main/Screenshot_690.png).
+![alt text](https://github.com/SLzDevOps/netology-virt-1/blob/main/Screenshot_691.png).
 
 
 ### Задача 2
