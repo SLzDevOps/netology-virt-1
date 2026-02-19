@@ -3,9 +3,11 @@
 ## Ссылка на задачу курсовой работы - https://github.com/netology-code/fops-sysadm-diplom/blob/diplom-zabbix/README.md
 
 
-### Развертывание инфраструктуры terraform
+### Задача 1
 
- Развернута инфраструктура с помощью terraform, 6 серверов.
+
+ 
+
 
 ![alt text](https://github.com/SLzDevOps/netology_devopswork/blob/main/Screenshots/Screenshot_592.png).
 ![alt text](https://github.com/SLzDevOps/netology_devopswork/blob/main/Screenshots/Screenshot_593.png).
@@ -14,7 +16,7 @@
 ![alt text](https://github.com/SLzDevOps/netology_devopswork/blob/main/Screenshots/Screenshot_601.png).
 
 
-### Установка и настройка с помощью Ansible
+### Задача 2
   
   
 1. Высоконагруженная база данных MySQL, критичная к отказу
@@ -57,7 +59,7 @@ vGPU (например, NVIDIA vGPU): Позволяет разрезать мо
   
 
 
-### Установка и настройка с помощью Ansible
+### Задача 3
   
   
 Сценарий 1: Крупная инфраструктура (100 ВМ, Windows-based, требует балансировки, репликации и автоматизации бэкапов)
@@ -102,7 +104,7 @@ Distrobox (альтернатива для продвинутых): Если в�
 Почему не QEMU: QEMU — невероятно мощный инструмент, но для простого тестирования нескольких дистрибутивов он избыточно сложен в настройке .
   
   
-### Установка и настройка с помощью Ansible
+### Задача 4
   
   
 1. Рост сложности управления
@@ -132,8 +134,6 @@ Distrobox (альтернатива для продвинутых): Если в�
 Невозможна "живая" миграция (live migration) между разными платформами. Для переноса ВМ требуется остановка и конвертация (например, с помощью StarWind V2V Converter или Microsoft Virtual Machine Converter), что ведет к простою
 
 
-
-### Установка и настройка с помощью Ansible
 
 
 
